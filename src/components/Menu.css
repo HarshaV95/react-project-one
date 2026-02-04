@@ -1,0 +1,81 @@
+.menu-container {
+  padding: 50px 40px;
+  max-width: 1200px;
+  margin: auto;
+  background: #f5f5f5;
+  height: 800px;
+  margin-top: 30px;
+  padding-top: 100px ;
+}
+
+.menu-container h1 {
+  font-size: 42px;
+  color: #333;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.menu-sub {
+  text-align: center;
+  color: #666;
+  font-size: 18px;
+  margin-bottom: 50px;
+  line-height: 1.6;
+}
+
+.menu-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.category-card {
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.category-image {
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  margin-bottom: 0;
+  border-radius: 4px 4px 0 0;
+}
+
+.category-image h2 {
+  font-size: 48px;
+  margin: 0;
+}
+
+.pizza-bg {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/src/assets/pizzaMenu.png') center/cover no-repeat;
+}
+
+.pasta-bg {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/src/assets/pastaMenu.png') center/cover no-repeat;
+}
+
+.risotto-bg {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/src/assets/ressotoMenu.png') center/cover no-repeat;
+}
+
+.category-card p {
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+  color: #666;
+  font-size: 16px;
+  margin: 0;
+}

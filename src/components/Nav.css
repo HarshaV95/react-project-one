@@ -1,0 +1,43 @@
+body{
+    margin:0px;
+    font-family: 'Helvetica'
+}
+body{
+    margin:0px;
+    font-family: 'Arial', sans-serif;
+}
+
+.myNav {
+  display: flex;              
+  justify-content: space-between; 
+  align-items: center;           
+  padding: 20px 40px;            
+  background-color: #333;        
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}   
+
+.myNav p {
+  color: #fff;                   
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;                     
+}
+
+.myNav ul {
+  list-style: none;              
+  display: flex;                 
+  gap: 30px;                     
+  margin: 0;
+  padding: 0;
+}
+
+.link {
+  text-decoration: none;         
+  color: #999;                   
+  font-size: 16px;
+  transition: color 0.3s ease;   
+}
+
+.link:hover {
+  color: #fff;                
+}

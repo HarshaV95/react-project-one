@@ -1,0 +1,75 @@
+.users-container {
+  padding: 50px 40px;
+  max-width: 1200px;
+  margin: auto;
+  background: #f5f5f5;
+  min-height: calc(100vh - 100px);
+}
+
+.users-container h1 {
+  margin-bottom: 30px;
+  font-size: 36px;
+  color: #333;
+  font-weight: bold;
+  text-align: center;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.card-id {
+  color: #999;
+  font-size: 12px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.card h3 {
+  margin: 10px 0;
+  color: #333;
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: bold;
+}
+
+.card-status {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+  color: #666;
+}
+
+.card button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.card button:hover {
+  background-color: #555;
+}

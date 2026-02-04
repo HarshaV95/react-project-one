@@ -1,0 +1,126 @@
+{
+  "pizza": [
+    {
+      "id": 1,
+      "name": "Margherita",
+      "description": "Classic pizza with tomato, mozzarella, and fresh basil",
+      "price": "₹250",
+      "image": "/src/assets/Margherit-pizza.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Pepperoni",
+      "description": "Traditional pizza topped with tomato sauce, cheese, and pepperoni",
+      "price": "₹300",
+      "image": "/src/assets/Pepper_Barbeque_&_Onion-pizza.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Four Cheese",
+      "description": "Blend of mozzarella, parmesan, gorgonzola, and ricotta",
+      "price": "₹320",
+      "image": "/src/assets/chiken-nonveg-pizza.png"
+    },
+    {
+      "id": 4,
+      "name": "Vegetarian",
+      "description": "Fresh vegetables including bell peppers, onions, and mushrooms",
+      "price": "₹280",
+      "image": "/src/assets/Fresh_Veggie-pizza.jpg"
+    }
+  ],
+  "pasta": [
+    {
+      "id": 1,
+      "name": "Spaghetti Carbonara",
+      "description": "Creamy pasta with eggs, bacon, and parmesan cheese",
+      "price": "₹300",
+      "image": "/src/assets/spaghetti-olio-e-aglio-recipe-pasta.png"
+    },
+    {
+      "id": 2,
+      "name": "Penne Bolognese",
+      "description": "Penne pasta with rich meat sauce and fresh tomatoes",
+      "price": "₹350",
+      "image": "/src/assets/pasta-in-red-sauce-pasta.png"
+    },
+    {
+      "id": 3,
+      "name": "Fettuccine Alfredo",
+      "description": "Creamy Alfredo sauce with butter and parmesan over fettuccine",
+      "price": "₹320",
+      "image": "/src/assets/fettuccine-alfredo-pasta.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Lasagna",
+      "description": "Layers of pasta with meat sauce, béchamel, and melted cheese",
+      "price": "₹400",
+      "image": "/src/assets/white-sauce-pasta.jpg"
+    }
+  ],
+  "risotto": [
+    {
+      "id": 1,
+      "name": "Risotto ai Funghi",
+      "description": "Creamy risotto with mushrooms and truffle oil",
+      "price": "₹420",
+      "image": "/src/assets/risotto1.png"
+    },
+    {
+      "id": 2,
+      "name": "Risotto al Tartufo",
+      "description": "Elegant risotto with black truffle and parmesan",
+      "price": "₹480",
+      "image": "/src/assets/risotto2.png"
+    },
+    {
+      "id": 3,
+      "name": "Risotto Milanese",
+      "description": "Traditional saffron risotto with butter and cheese",
+      "price": "₹380",
+      "image": "/src/assets/risotto3.png"
+    },
+    {
+      "id": 4,
+      "name": "Seafood Risotto",
+      "description": "Creamy risotto with shrimp, scallops, and mussels",
+      "price": "₹450",
+      "image": "/src/assets/shrimp-8000534_1920.jpg"
+    }
+  ],
+
+  "burger": [
+    {
+      "id": 1,
+      "name": "Risotto ai Funghi",
+      "description": "Creamy risotto with mushrooms and truffle oil",
+      "price": "₹420",
+      "image": "/src/assets/risotto1.png"
+    },
+    {
+      "id": 2,
+      "name": "Risotto al Tartufo",
+      "description": "Elegant risotto with black truffle and parmesan",
+      "price": "₹480",
+      "image": "/src/assets/risotto2.png"
+    },
+    {
+      "id": 3,
+      "name": "Risotto Milanese",
+      "description": "Traditional saffron risotto with butter and cheese",
+      "price": "₹380",
+      "image": "/src/assets/risotto3.png"
+    },
+    {
+      "id": 4,
+      "name": "Seafood Risotto",
+      "description": "Creamy risotto with shrimp, scallops, and mussels",
+      "price": "₹450",
+      "image": "/src/assets/shrimp-8000534_1920.jpg"
+    }
+  ]
+
+
+
+}
